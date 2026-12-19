@@ -1,19 +1,8 @@
 # Hi, I'm Zhuoran Fu
 
-Computer Science · University of York · Artificial Intelligence
-
+Computer Science · University of York · Computer Vision
 [Website](https://jiangluo.uk) · [GitHub](https://github.com/Jason-blips) · [LinkedIn](https://linkedin.com/in/zhuoran-fu-932867352) · [Kaggle](https://kaggle.com/zhuoranfu) · [Email](mailto:zxn515@york.ac.uk)
 
----
-
-## Current
-
-- **Research Intern, RTDS Lab** 
-  - Motion and path planning in dynamic environments
-  - Optimisation-based and deep learning approaches
-  - Bio-inspired robotics and adaptive control
-  - Multi-sensory integration and human-robot collaboration
-- Built lightweight accounting Android app **[Tally Drop 落记](https://app.jiangluo.uk)**
 
 ---
 
