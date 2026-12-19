@@ -1,12 +1,12 @@
 # Hi, I'm Zhuoran Fu
 
 Computer Science · University of York · Computer Vision
+
 [Website](https://jiangluo.uk) · [GitHub](https://github.com/Jason-blips) · [LinkedIn](https://linkedin.com/in/zhuoran-fu-932867352) · [Kaggle](https://kaggle.com/zhuoranfu) · [Email](mailto:zxn515@york.ac.uk)
 
 
 ---
 
-## Stack
 
 **General**
 
